@@ -9,8 +9,8 @@
   <sub>
     <!-- top-repos:start -->
     <a href="https://github.com/lxwiq/AudioSort">audiosort</a> ·
-    <a href="https://github.com/lxwiq/ktc-edit">ktc-edit</a> ·
     <a href="https://github.com/lxwiq/gba-to-3ds-cia">gba-to-3ds-cia</a> ·
+    <a href="https://github.com/lxwiq/ktc-edit">ktc-edit</a> ·
     <a href="https://github.com/lxwiq/lolos-bbox-4k">lolos-bbox-4k</a> ·
     <a href="https://github.com/lxwiq/palworld-wine-egg">palworld-wine-egg</a> ·
     <a href="https://github.com/lxwiq/soundground">soundground</a>
